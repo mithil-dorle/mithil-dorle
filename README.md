@@ -4,8 +4,8 @@
 
 <div align="center">
 
-<!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mithil%20Meghshyam%20Dorle&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Data%20Validation%20%26%20ETL%20Engineer%20%7C%20Ex-ISRO%20Intern&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<!-- Header Wave Banner 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mithil%20Meghshyam%20Dorle&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Data%20Validation%20%26%20ETL%20Engineer%20%7C%20Ex-ISRO%20Intern&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />  -->
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://git.io/typing-svg">
