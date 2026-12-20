@@ -4,8 +4,8 @@
 
 <div align="center">
 
-<!-- Header Wave Banner 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mithil%20Meghshyam%20Dorle&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Data%20Validation%20%26%20ETL%20Engineer%20%7C%20Ex-ISRO%20Intern&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />  -->
+<!-- Header Wave Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Mithil%20Dorle&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Data%20Modeling%20%7C%20ETL%20Pipeline&descAlignY=60&descSize=20" width="100%"/>
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://git.io/typing-svg">
@@ -22,6 +22,7 @@
   <a href="mailto:mithildorle17@gmail.com">
     <img src="https://img.shields.io/badge/mithildorle17%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
+  
   <!-- Uncomment below once you deploy a portfolio or Kaggle profile -->
   <!--
   <a href="https://kaggle.com/YOUR_KAGGLE_HANDLE" target="_blank">
@@ -31,6 +32,7 @@
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/>
   </a>
   -->
+  <img src="https://img.shields.io/badge/Status-Open_to_Work-2ea44f?style=for-the-badge" alt="Status" />
   <img src="https://komarev.com/ghpvc/?username=mithil-dorle&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -132,7 +134,29 @@ mithil = DataProfessional()
 
 ## 📌 Featured Projects
 
-### 1. 🛒 E-Commerce Consumer Behaviour Analysis
+### 1. 🏗️ Data Warehouse & Analytics Solution
+`SQL Server` · `ETL` · `Medallion Architecture` · `Dimensional Modeling`
+
+> Raw ERP + CRM CSV chaos in. Clean, analytics-ready Star Schema out.
+
+```text
+  🥉 BRONZE            🥈 SILVER             🥇 GOLD
+ ┌──────────┐        ┌───────────┐        ┌──────────────┐
+ │ Raw CSVs │  ───►  │ Cleansed  │  ───►  │  Star Schema │
+ │ ERP+CRM  │        │ Unified   │        │ Fact + Dims  │
+ └──────────┘        └───────────┘        └──────────────┘
+   "ugh"             "better"             "executive-ready ✨"
+```
+
+- Built the full **Bronze → Silver → Gold** pipeline in SQL Server
+- Standardised data quality rules + wrote proper data model documentation
+- Modelled fact & dimension tables to make complex analytical queries fast and reporting reliable
+
+[![Repo](https://img.shields.io/badge/View_Repo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/mithil-dorle/sql-data-warehouse-project)
+
+
+
+### 2. 🛒 E-Commerce Consumer Behaviour Analysis
 > **Stack:** `Python` • `Pandas` • `Matplotlib` • `Seaborn`  
 > <!--🔗 **[View Repository](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME)** *(Update link)* -->
 
@@ -140,6 +164,8 @@ mithil = DataProfessional()
 - **Revenue & Segment Discovery:** Identified **Jewelry & Accessories ($15.1K)** and **Wants-based purchases ($292.01 AOV)** as primary revenue drivers across product categories and shopper intent.
 - **Loyalty & Pricing Strategy:** Evaluated **52.1% discount adoption** and loyalty vs. non-member spend (**$261.27 vs. $288.37 AOV**), designing a controlled **A/B testing framework** to measure true incremental margin.
 - **Seasonality & UX Optimization:** Uncovered an **April sales peak ($28.6K)** and benchmarked online channel satisfaction (**5.57/10**) to guide inventory planning and cross-channel UX improvements.
+
+[![Repo](https://img.shields.io/badge/View_Repo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/mithil-dorle/DWH-advance-data-analysis-sql)
 
 ---
 <!--
@@ -163,11 +189,15 @@ mithil = DataProfessional()
 </div>
 -->
 
+
 <div align="center">
+
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mithil-dorle&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mithil-dorle&layout=compact&theme=tokyonight&hide_border=true" />
+
   <img src="https://streak-stats.demolab.com?user=mithil-dorle&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
----
 ---
 
 
@@ -241,4 +271,30 @@ mithil = DataProfessional()
 ---
 -->
 
+## 🎯 Currently
+
+- 🔭 Looking for **Data Analyst / Data Engineer / BI** roles
+- 🌱 Levelling up on advanced SQL, dashboarding and pipeline design
+- 💬 Ask me about: satellite altimetry, data validation, star schemas, why your CSV has 14 date formats
+- ⚡ Fun fact: I've compared satellite wave heights against ocean buoys. Your Excel sheet doesn't scare me.
+
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithil-dorle-)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mithildorle17@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithil-dorle)
+
+<br/>
+
+*"If the data looks too good to be true, I'm already writing the validation script."* 🕵️
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+
+</div>
+
+<!-- end -->
 
